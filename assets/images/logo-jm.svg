@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="32" viewBox="0 0 40 32" fill="none">
   <title>&gt; jm</title>
   <rect x="1" y="4.5" width="38" height="23" rx="3" fill="#101418" stroke="#4fb0e8" stroke-width="1.4"/>
   <path d="M5 12 L10 16 L5 20" stroke="#ff7a5c" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
