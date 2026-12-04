@@ -1,0 +1,54 @@
+---
+# Hoja principal: paleta «Sala de control» sobre el skin oscuro de Minimal Mistakes.
+# Las variables se definen antes del skin; el skin y el tema usan !default y las respetan.
+search: false
+---
+
+@charset "utf-8";
+
+/* Paleta «Sala de control»: grafito, azul cielo y rojo misión */
+$mc-graphite: #101418;
+$mc-panel: #182027;
+$mc-text: #dfe5ea;
+$mc-sky: #4fb0e8;
+$mc-mission: #ff7a5c;
+
+$background-color: $mc-graphite;
+$text-color: $mc-text;
+$primary-color: $mc-sky;
+$border-color: #2a3540;
+$code-background-color: $mc-panel;
+$code-background-color-dark: #0c1014;
+$form-background-color: $mc-panel;
+$footer-background-color: #0c1014;
+$link-color: $mc-sky;
+$link-color-hover: mix(#fff, $mc-sky, 30%);
+$link-color-visited: mix(#000, $mc-sky, 15%);
+$masthead-link-color: $mc-text;
+$masthead-link-color-hover: $mc-sky;
+$navicon-link-color-hover: $mc-panel;
+$muted-text-color: #8996a2;
+$warning-color: $mc-mission;
+
+@import "minimal-mistakes/skins/dark"; // skin base
+@import "minimal-mistakes"; // parciales del tema
+
+/* Franja roja de misión bajo la cabecera */
+.masthead {
+  border-bottom: 2px solid $mc-mission;
+}
+
+/* Etiquetas y categorías en rojo misión */
+.page__taxonomy-item {
+  color: $mc-mission;
+  border-color: mix($mc-mission, $mc-graphite, 45%);
+
+  &:hover {
+    color: mix(#fff, $mc-mission, 25%);
+  }
+}
+
+/* Título del sitio en azul cielo al pasar el ratón */
+.site-title:hover {
+  color: $mc-sky;
+}

@@ -3,7 +3,7 @@
 # Para actualizar el tema basta con cambiar la versión de remote_theme.
 
 remote_theme             : "mmistakes/minimal-mistakes@4.28.1"
-minimal_mistakes_skin    : "default"
+minimal_mistakes_skin    : "dark"      # base; colores propios en assets/css/main.scss
 
 # Sitio
 locale                   : "es-ES"
