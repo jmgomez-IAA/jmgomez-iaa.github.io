@@ -183,3 +183,9 @@ Finalmente copiamos nuestra ID RSA a la nueva maquina
 The ssh-copy-id command (in the openssh-client package and installed by default) does exactly this:
 `$ ssh-copy-id user@hostname.example.com`
 copies the public key of your default identity (use -i identity_file for other identities) to the remote hos
+
+
+## Referencias
+
+- [ArchWiki: Installation guide](https://wiki.archlinux.org/title/Installation_guide), la referencia oficial y siempre actualizada.
+- [silentz/arch-linux-install-guide](https://github.com/silentz/arch-linux-install-guide): guía paso a paso muy completa, con configuración de escritorio, hibernación y una colección de soluciones a problemas habituales.
