@@ -114,19 +114,16 @@ analytics:
 author:
   name             : "Juan Manuel Gómez"
   avatar           : "/assets/images/helmet-avatar.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "No **pzroblemo**."
+  bio              : "Ingeniero de instrumentación y software de vuelo en el IAA-CSIC."
   location         : "Granada (Spain)"
   email            :
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:greenlean@gmail.com"
+      url: "mailto:jmgomez@iaa.es"
     - label: "Website"
       icon: "fas fa-fw fa-link"
-      url: "http://jmgomez.famgo.es"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/grLean"
+      url: "https://home.iaa.csic.es/~jmgomez/"
     #- label: "Facebook"
     #  icon: "fab fa-fw fa-facebook-square"
       # url: "https://facebook.com/"
@@ -140,9 +137,6 @@ author:
 # Site Footer
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/grLean"
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
       # url:
