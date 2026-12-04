@@ -7,6 +7,7 @@ tags:
   - fedora
   - sysadmin
   - elf
+excerpt: "Cuando un ELF se queja de que no encuentra una biblioteca (por ejemplo, bad ELF interpreter): cómo averiguar qué falta e instalarlo."
 ---
 
 # Descripcion

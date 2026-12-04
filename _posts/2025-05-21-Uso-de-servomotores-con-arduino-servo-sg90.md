@@ -8,6 +8,7 @@ redirect_from:
 tags:
   - arduino
   - servo
+excerpt: "Funcionamiento y características del servomotor SG90, conexión con la placa Arduino y uso de la biblioteca Servo."
 ---
 
 ## Introducción

@@ -16,6 +16,7 @@ baseurl                  : ""
 repository               : "jmgomez-IAA/jmgomez-iaa.github.io"
 logo                     : "/assets/images/helmet-avatar.jpg"
 words_per_minute         : 200
+date_format              : "%d/%m/%Y"
 enable_copy_code_button  : true
 timezone                 : "Europe/Madrid"
 
