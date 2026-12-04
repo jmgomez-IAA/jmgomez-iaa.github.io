@@ -39,7 +39,8 @@ $warning-color: $mc-mission;
 }
 
 /* Etiquetas y categorías en rojo misión */
-.page__taxonomy-item {
+.page__taxonomy .page__taxonomy-item,
+.taxonomy__index a {
   color: $mc-mission;
   border-color: mix($mc-mission, $mc-graphite, 45%);
 
