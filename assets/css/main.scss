@@ -53,3 +53,7 @@ $warning-color: $mc-mission;
 .site-title:hover {
   color: $mc-sky;
 }
+
+// Logo «> jm»: que la cabecera no lo encoja a 0 px en pantallas estrechas
+.site-logo { flex-shrink: 0; }
+.site-logo img { height: 2rem; width: auto; max-width: none; }
