@@ -7,7 +7,11 @@ tags:
   - nextcloud
   - podman
   - devops
+excerpt: "Nextcloud es una serie de programas cliente-servidor con el objetivo de crear servicio de alojamiento de archivos. Nextcloud ha evolucionado a un sistema software de colaboración ofreciendo ficheros, calendarios, contactos e incluso Kanban Boards."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Nextcloud es una serie de programas cliente-servidor con el objetivo de crear servicio de alojamiento de archivos. Nextcloud ha evolucionado a un sistema software de colaboración ofreciendo ficheros, calendarios, contactos e incluso Kanban Boards.
 

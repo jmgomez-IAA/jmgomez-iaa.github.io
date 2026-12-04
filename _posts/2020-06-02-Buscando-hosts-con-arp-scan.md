@@ -5,8 +5,12 @@ categories:
   - blog
 tags:
   - tools
-  - admin
+  - sysadmin
+excerpt: "arp-scan permite escanear una red local y descubrir los dispositivos IPv4 conectados a ella."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 ARP scan permite escanear una red LAN y descubrir los dispositivos IPv4 connectados a ella.
 # Descripcion

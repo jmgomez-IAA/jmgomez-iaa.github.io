@@ -6,8 +6,13 @@ categories:
 tags:
   - btrfs
   - tools
-  - admin
+  - sysadmin
+  - archlinux
+excerpt: "BTRFS es un sistema de archivos copy-on-write (CoW) para Linux que incluye caracteristicas enfocadas a la tolerancia a fallos, reparación y facil administracion."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 BTRFS es un sistema de archivos copy-on-write (CoW) para Linux que incluye caracteristicas enfocadas a la tolerancia a fallos, reparación y facil administracion. 
 

@@ -4,11 +4,13 @@ date: 2020-02-27
 categories:
   - blog
 tags:
+  - gaisler
   - grmon
   - gr718b
   - spacewire
   - uart
   - python
+excerpt: "En 2016 espié con socat lo que GRMON envía por la AHB Debug UART de una LEON3 y vi que el protocolo es muy sencillo. En 2020, preparando las pruebas del router SpaceWire GR718B de Cobham Gaisler, me hizo falta justo eso: el GR718B tiene…"
 ---
 
 > Escrito en 2026 a partir de mi repositorio *pyGRMON* de febrero de 2020, que ya he retirado. Era un puñado de scripts de banco de pruebas; aquí queda lo que tenía de interesante.

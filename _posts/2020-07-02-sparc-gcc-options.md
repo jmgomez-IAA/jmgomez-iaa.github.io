@@ -4,10 +4,14 @@ date: 2020-07-02
 categories:
   - blog
 tags:
+  - gaisler
   - leon3
-  - sw
   - grlib
+excerpt: "BCC es el compilador para arquitecturas leon3 de la grlib."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 # BCC
 
 BCC es el compilador para arquitecturas __leon3__ de la __grlib__. 

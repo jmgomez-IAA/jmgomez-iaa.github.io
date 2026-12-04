@@ -1,11 +1,13 @@
 ---
 title: "Uso de servomotores con Arduino - Servo SG90"
 date: 2025-05-21
-categories: [Arduino, Tutoriales]
+categories:
+  - blog
+redirect_from:
+  - /arduino/tutoriales/Uso-de-servomotores-con-arduino-servo-sg90/
 tags:
   - arduino
   - servo
-  - info
 ---
 
 ## Introducción

@@ -1,9 +1,17 @@
 ---
-layout: post
 title: "Tutorial de MicroBlaze con Vivado y Vitis"
 date: 2025-05-23
-categories: [fpga, xilinx, vivado, vitis, tutorial]
-tags: [microblaze, xilinx, digilent, vivado, vitis]
+categories:
+  - blog
+redirect_from:
+  - /fpga/xilinx/vivado/vitis/tutorial/MicroBlaze-Vitis-tutorial/
+tags:
+  - fpga
+  - microblaze
+  - xilinx
+  - digilent
+  - vivado
+  - vitis
 ---
 
 Este tutorial te guiará por el proceso de configuración de un proyecto en Vivado y Vitis para trabajar con el procesador **MicroBlaze**. Incluye la creación de un diseño de hardware con periféricos AXI GPIO conectados a botones y LEDs, y la creación de un proyecto baremetal en Vitis.

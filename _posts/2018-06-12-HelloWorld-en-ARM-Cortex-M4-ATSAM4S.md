@@ -10,6 +10,7 @@ tags:
   - gcc
   - bare-metal
   - edbg
+excerpt: "En esta segunda entrada de la serie vamos a compilar nuestro primer programa y grabarlo en la placa."
 ---
 
 > Entrada de junio de 2018, recuperada de mi primer blog. He corregido el formato y un par de órdenes, y traducido algunos párrafos.

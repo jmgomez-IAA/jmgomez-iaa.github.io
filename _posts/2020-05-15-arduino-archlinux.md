@@ -4,10 +4,14 @@ date: 2020-05-15
 categories:
   - blog
 tags:
-  - i3wm
   - arduino
   - sysadmin
+  - archlinux
+excerpt: "Arduino esta incluido en los repositorios de Archlinux, asi que la instalación es sencilla ya que pacman se encargará de hacerla."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Arduino esta incluido en los repositorios de Archlinux, asi que la instalación es sencilla ya que pacman se encargará de hacerla.
 

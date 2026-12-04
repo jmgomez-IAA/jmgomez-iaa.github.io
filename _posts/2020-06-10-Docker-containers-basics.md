@@ -6,7 +6,11 @@ categories:
 tags:
   - tools
   - sysadmin
+excerpt: "Docker es una plataforma de contenedores para encapsular ejecuciones."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Docker es una plataforma de contenedores para encapsular ejecuciones.
 

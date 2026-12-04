@@ -4,11 +4,13 @@ date: 2016-11-03
 categories:
   - blog
 tags:
+  - gaisler
   - leon3
   - grlib
   - grmon
   - uart
   - socat
+excerpt: "GRMON es el monitor de depuración de Gaisler para procesadores LEON. Cuando no hay JTAG ni SpaceWire a mano, se conecta por un simple puerto serie a la AHB Debug UART (AHBUART) del diseño GRLIB. Quería saber qué viaja exactamente por ese…"
 ---
 
 > Escrito en 2026 a partir de mis notas de noviembre de 2016. GRMON 1.1.58 y GRLIB build 4109 eran las versiones de entonces; el protocolo de la AHB UART no ha cambiado.

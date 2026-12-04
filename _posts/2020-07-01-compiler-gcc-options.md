@@ -5,8 +5,11 @@ categories:
   - blog
 tags:
   - gcc
-  - sw
+excerpt: "GCC Compiler es un compilador de C/C++ muy potente y popular para varias distribuciones de Linux. Este artículo explica algunas de las opciones populares del compilador GCC."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 # GCC
 
 GCC Compiler es un compilador de C/C++ muy potente y popular para varias distribuciones de Linux. Este artículo explica algunas de las opciones populares del compilador GCC.

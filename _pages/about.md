@@ -1,19 +1,36 @@
 ---
 permalink: /about/
-title: "About me"
+title: "Sobre mí"
 ---
 
-Hola. Soy Juanma, Ingeniero informatico, apasionado del hardware
+Soy Juanma, ingeniero de instrumentación y software de vuelo en el [Instituto de Astrofísica de Andalucía (IAA-CSIC)](https://www.iaa.csic.es/), en Granada. Hardware que vuela y software que lo hace hablar: FPGA, LEON3, SpaceWire y, ahora, *edge computing* para procesar datos a bordo.
 
-Soy Sagitario, y por lo tanto de naturaleza positiva. Mi vida siempre ha estado regida por la busqueda .... Durante mucho tiempo, me ha apasionado la lectura y la naturaleza. Entre mis libros favoritos, siepre ha estado el arbol de la ciencia de Pio Barojo, Me encanta descubrir lugares, que parecen estar pintados por el mejor pintor.
-Durante muchos años, mi vida se desarrollo en zonas rurales lo que me dio libertad y tiempo. Lejos del ritmo frenetico de la ciudad, tuve tiempo de aprender a disfrutar de la Naturaleza, bucear entre posidoneas y peces, rastrear berberechos en las extensas sabanas de Cabo de Gata, alcanzar las cimas mas altas que me rodeaban en Sierra Nevada.
+## Líneas de trabajo
 
-Me gradue en Ingenieria Informatica, en 2007, especializado en Hardware, Robotica e Inteligrancia Artifical por lo que pronto mi camino me alejo del software __mas comun__ y comence mis andanzas en el mundo de los sistemas empotrados y sistems-on-chip.
+- **Instrumentación científica.** Electrónica de interfaz y software de vuelo de NOMAD (ExoMars TGO), VHDL para la FPGA RTAX4000 de la MEU, placa de router SpaceWire y simuladores de EGSE.
+- **Investigación espacial.** Electrónica de PLATO, preparación de HAYDN y el prototipo de DPU en tiempo real de DUSTER.
+- **Edge computing y HPC.** Una arquitectura inteligente para el procesado distribuido de datos en sistemas espaciales: SpaceWire, IoT y aprendizaje automático embebido.
 
-Mi pasion por escudriñar el fondo marino en busca de animalitos extraños, me llevo a descubrir la belleza de los sistemas de proposito especifico. Y comence a trabajar en sistemas basados en FPGAs, tratando de aportar mi granito de arena al procesamiento de imagenes.
+## Trayectoria
 
-Como la cabra siempre tira al monte, no tarde mucho es buscar como encajar los procesadores dentro de las FPGAs y comence a desarrollar aplicaciones de Arquitectura de computadores.
+| Año | |
+|---|---|
+| 2012 | Entro en el IAA: buses de NOMAD y simulador de la nave |
+| 2016 | MEU: FPGA, router SpaceWire y simuladores de pruebas |
+| 2024 | Plaza de investigación: PLATO, HAYDN y operaciones de NOMAD |
 
-La vida en la ciudad, me alejo de la Naturaleza y tuve que dejar de mirar abajo, para empezar a mirar al cielo -¿Que significa ser Sagitario? ¿Que estrellas conforman esa constelacion?-. Entonces, consegui mi pequeño hueco en desarrollo tecnologio espacial en el IAA.
+Las publicaciones están en [ORCID](https://orcid.org/0000-0001-6295-4035) y los proyectos, en la página de [proyectos](/proyectos/).
 
-Y ahora, que hago diseño electronico con este blog trato de mitigar la morriña de mi amado software.
+## Este blog
+
+Empezó como un cuaderno de bitácora: notas cortas para acordarme de cómo hice las cosas. Hay de todo: depuración de LEON3, microcontroladores ARM, FPGA, Linux, contenedores… Muchas entradas son antiguas y conservan su fecha original, así que algunas versiones de herramientas ya están superadas.
+
+## Fuera del laboratorio
+
+Sagitario, así que positivo por naturaleza. Banda sonora: *Sympathy for the Devil*, de los Rolling Stones.
+
+Me gusta estar al aire libre: me puedes encontrar en las cumbres de Sierra Nevada, en las llanuras de Cabo de Gata o navegando. Bici, moto, escalada, montaña, vela y buceo. Aunque estos días mi mejor proyecto es criar niños felices.
+
+## Contacto
+
+[jmgomez@iaa.es](mailto:jmgomez@iaa.es) · [Web en el IAA](https://home.iaa.csic.es/~jmgomez/) · [GitHub](https://github.com/jmgomez-IAA) · [LinkedIn](https://www.linkedin.com/in/jmgomez-iaa)

@@ -5,9 +5,13 @@ categories:
   - blog
 tags:
   - i3wm
-  - arch
+  - archlinux
   - sysadmin
+excerpt: "Primera lista de aplicaciones que instalo en Arch Linux, empezando por el correo con mutt y neomutt."
 ---
+
+**Entrada de 2019.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 # Introduccion
 Algunas de las aplicaciones seleccionadas de  las lista:

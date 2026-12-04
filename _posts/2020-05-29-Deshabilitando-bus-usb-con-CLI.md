@@ -6,7 +6,11 @@ categories:
 tags:
   - usb
   - device-tree
+excerpt: "En Linux podemos manejar los dispositivos hardware desde la consola; por ejemplo, deshabilitar un bus USB."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 En linux podemos manejar los dispositivos HW de nuestro sistema desde la consola. 
 # Descripcion

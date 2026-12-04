@@ -4,11 +4,12 @@ date: 2018-03-14
 categories:
   - blog
 tags:
+  - gaisler
   - leon3
   - sparc
   - bcc
   - grmon
-  - sw
+excerpt: "En un programa bare-metal (sin sistema operativo) sobre LEON3 quería capturar un trap concreto, la división entera por cero, y simplemente contar cuántas veces ocurría. Parece tan fácil como instalar una función C en la tabla de traps. No…"
 ---
 
 > Escrito en 2026 a partir de mis notas sobre LEON3, recopiladas en marzo de 2018. El compilador era el antiguo `sparc-elf-gcc` 4.4.2 de BCC; con BCC2 los nombres de las funciones cambian, pero la arquitectura SPARC V8 es la misma.

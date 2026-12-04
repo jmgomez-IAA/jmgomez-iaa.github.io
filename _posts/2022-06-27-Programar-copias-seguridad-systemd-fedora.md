@@ -7,7 +7,11 @@ tags:
   - systemd
   - sysadmin
   - backup
+excerpt: "Systemd incorpora timers para poder automatizar tareas que deben ejecutarse pediodicamente."
 ---
+
+**Entrada de 2022.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Systemd incorpora timers para poder automatizar tareas que deben ejecutarse pediodicamente.
 

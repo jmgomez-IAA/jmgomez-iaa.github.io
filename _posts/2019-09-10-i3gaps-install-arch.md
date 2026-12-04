@@ -5,9 +5,13 @@ categories:
   - blog
 tags:
   - i3wm
-  - arch
+  - archlinux
   - sysadmin
+excerpt: "Instalación del entorno gráfico con Xorg y el gestor de ventanas i3-gaps en Arch Linux."
 ---
+
+**Entrada de 2019.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 # Descripcion
 i3 es un gestor de ventanas y como tal requiere de un servidor de ventanas. 

@@ -4,11 +4,13 @@ date: 2013-12-16
 categories:
   - blog
 tags:
+  - gaisler
   - rtems
   - leon3
   - sparc
   - gcov
   - testing
+excerpt: "En software de vuelo no basta con que las pruebas pasen: hay que demostrar qué parte del código ejecutan. En 2013 necesitábamos medir la cobertura del software de un instrumento que corría sobre RTEMS 4.10 en un procesador LEON3. Probé dos…"
 ---
 
 > Escrito en 2026 a partir de mis notas de diciembre de 2013. RTEMS 4.10, GCC 4.4.7 y TSIM son versiones antiguas; las herramientas de cobertura de RTEMS han cambiado desde entonces, pero las ideas siguen valiendo.

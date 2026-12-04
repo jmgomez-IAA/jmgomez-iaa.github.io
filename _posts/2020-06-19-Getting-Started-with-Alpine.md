@@ -7,7 +7,11 @@ tags:
   - docker
   - tools
   - sysadmin
+excerpt: "Alpine es una distribución ligera de Linux basada en musl libc y busybox. Hay una imagen docker basada en Alpine de unos 5mb de tamaño."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 # Alpine Linux
 
 Alpine es una distribución ligera de Linux basada en musl libc y busybox. Hay una imagen docker basada en Alpine de unos 5mb de tamaño.

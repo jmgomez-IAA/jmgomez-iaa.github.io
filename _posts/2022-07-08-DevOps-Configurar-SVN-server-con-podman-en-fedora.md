@@ -7,7 +7,11 @@ tags:
   - svn
   - podman
   - devops
+excerpt: "SVN es un control de versiones para ficheros binarios."
 ---
+
+**Entrada de 2022.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 SVN es un control de versiones para ficheros binarios.
 

@@ -5,8 +5,13 @@ categories:
   - blog
 tags:
   - tools
-  - admin
+  - sysadmin
+  - archlinux
+excerpt: "Gollum es un generador de sitios webs estaticos, estilo wiki, escrito en Ruby. Los datos almacenados por los wikis Gollum son solo text en ficheros formateados empleando algunos de los markdown habituales en un repositorio Git."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Gollum es un generador de sitios webs estaticos, estilo wiki, escrito en Ruby. Los datos almacenados por los wikis Gollum son solo text en ficheros formateados empleando algunos de los markdown habituales en un repositorio Git.
 

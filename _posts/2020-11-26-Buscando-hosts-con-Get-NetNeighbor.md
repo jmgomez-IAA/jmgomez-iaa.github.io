@@ -5,8 +5,12 @@ categories:
   - blog
 tags:
   - tools
-  - admin
+  - sysadmin
+excerpt: "El cmdlet Get-NetNeighbor de PowerShell permite descubrir los dispositivos conectados a una red local desde Windows."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 EL modulo [Get_NetNeighbor](https://docs.microsoft.com/en-us/powershell/module/nettcpip/get-netneighbor?view=win10-ps) de plowershell permite escanear una red LAN y descubrir los dispositivos connectados a ella.
 # Descripcion

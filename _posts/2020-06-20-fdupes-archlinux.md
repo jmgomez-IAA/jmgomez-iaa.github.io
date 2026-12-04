@@ -4,10 +4,14 @@ date: 2020-06-20
 categories:
   - blog
 tags:
-  - i3wm
   - fdupes
   - sysadmin
+  - archlinux
+excerpt: "Resulta imposible seguir el rastro a nuestros ficheros que estan repartidos en mil sitios; cloud, backups, pendrives. La herramienta fdupes permite identificar o eliminar archivos duplicados que residen dentro de directorios específicos."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 # fdupes
 
 Resulta imposible seguir el rastro a nuestros ficheros que estan repartidos en mil sitios; cloud, backups, pendrives. La herramienta **fdupes** permite identificar o eliminar archivos duplicados que residen dentro de directorios específicos.

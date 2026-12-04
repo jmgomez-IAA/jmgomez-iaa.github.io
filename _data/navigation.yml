@@ -1,10 +1,12 @@
-# main links
+# Menú superior
 main:
-  - title: "About"
-    url: https://jmgomez-iaa.github.io/about/
-  # - title: "Sample Posts"
-  #   url: /year-archive/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "Entradas"
+    url: /year-archive/
+  - title: "Series"
+    url: /series/
+  - title: "Etiquetas"
+    url: /tags/
+  - title: "Proyectos"
+    url: /proyectos/
+  - title: "Sobre mí"
+    url: /about/

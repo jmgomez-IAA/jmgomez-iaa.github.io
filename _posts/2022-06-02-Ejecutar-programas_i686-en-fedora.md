@@ -4,10 +4,15 @@ date: 2022-06-02
 categories:
   - blog
 tags:
+  - gaisler
   - fedora
   - sysadmin
   - grmon
+excerpt: "GRMON v1 es una aplicacion 32 bits y por lo tanto para poder ejecutarla en los sistemas x64 necesitamos las librerias dinamicas que emplea."
 ---
+
+**Entrada de 2022.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 GRMON v1 es una aplicacion 32 bits y por lo tanto para poder ejecutarla en los sistemas x64 necesitamos las librerias dinamicas que emplea.
 

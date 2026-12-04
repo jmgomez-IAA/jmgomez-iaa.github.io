@@ -6,7 +6,11 @@ categories:
 tags:
   - tools
   - ffmpeg
+excerpt: "Cómo añadir una marca de agua a un vídeo con ffmpeg, la herramienta libre para grabar, convertir y transmitir audio y vídeo."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 FFMPEG es una herramienta open source que permite grabar, convertir y transmitir audio y video. se the VLC player instead
 

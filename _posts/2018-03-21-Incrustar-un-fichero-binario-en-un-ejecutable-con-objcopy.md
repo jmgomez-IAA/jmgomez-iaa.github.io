@@ -4,11 +4,12 @@ date: 2018-03-21
 categories:
   - blog
 tags:
+  - gaisler
   - gcc
   - binutils
   - sparc
   - leon3
-  - sw
+excerpt: "En un sistema embebido sin sistema de ficheros a veces hay que llevar datos dentro del propio programa: una tabla de calibración, una imagen de PROM para cargar en otro dispositivo, un fichero de prueba. Convertirlo a mano en un array de C…"
 ---
 
 > Escrito en 2026 a partir de mis notas de 2018. Los ejemplos usan el compilador `sparc-elf` de BCC, pero la técnica es la misma con cualquier `objcopy` de GNU binutils.

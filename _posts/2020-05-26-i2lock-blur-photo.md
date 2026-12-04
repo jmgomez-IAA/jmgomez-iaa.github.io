@@ -5,8 +5,11 @@ categories:
   - blog
 tags:
   - i3wm
-  - misc
+excerpt: "En i3wm podemos bloquear la pantalla del ordenador empleando i3lock. Este bloqueo es aburrido y monotono, asi que lo vamos a mejorar."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 En i3wm podemos bloquear la pantalla del ordenador empleando i3lock. Este bloqueo es aburrido y monotono, asi que lo vamos a mejorar.
 

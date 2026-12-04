@@ -4,11 +4,13 @@ date: 2020-04-22
 categories:
   - blog
 tags:
+  - gaisler
   - leon3
   - grlib
   - grmon
   - fpga
   - vivado
+excerpt: "En abril de 2020 quería un LEON3 para trabajar en casa sin depender de una placa de desarrollo grande. La Digilent CMOD A7-35T es una FPGA Artix-7 (XC7A35T) del tamaño de un chip DIP de 48 patillas, con USB, 512 KB de SRAM y una flash SPI.…"
 ---
 
 > Escrito en 2026 a partir del README del proyecto y de mis notas de abril de 2020. Las versiones (GRLIB 2019.4, Vivado 2019.2, GRMON 3.2.2) son las de entonces. Si recupero más material del proyecto, ampliaré la entrada.

@@ -6,7 +6,8 @@ categories:
 tags:
   - btrfs
   - tools
-  - admin
+  - sysadmin
+  - archlinux
 ---
 
 Vamos a recuperar la información de nuestro, olvidado, sistema BTRFS y asi aprovechamos para hacer un pequeño repaso  a los comandos mas frecuentes. 

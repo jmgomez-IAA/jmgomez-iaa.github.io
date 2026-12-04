@@ -9,6 +9,7 @@ tags:
   - atsam4s
   - gcc
   - bare-metal
+excerpt: "Esta serie es una introducción a los microcontroladores ATSAM4S de Microchip (antes Atmel), con núcleo ARM Cortex-M4, para empezar a programarlos sin usar ASF (Advanced Software Framework), solo con el compilador y las herramientas de GNU."
 ---
 
 > Entrada de junio de 2018, recuperada de mi primer blog. He corregido el formato y traducido algunos párrafos; las versiones de las herramientas son las de entonces.

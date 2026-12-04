@@ -6,8 +6,13 @@ categories:
 tags:
   - network
   - systemd
-  - admin
+  - sysadmin
+  - archlinux
+excerpt: "Systemd es un gestor de sistemas y servicios encargado de iniciar el sistema."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Systemd es un gestor de sistemas y servicios encargado de iniciar el sistema. 
 

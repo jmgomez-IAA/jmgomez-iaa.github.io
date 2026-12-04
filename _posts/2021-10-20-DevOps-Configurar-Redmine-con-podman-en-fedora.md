@@ -7,7 +7,11 @@ tags:
   - redmine
   - podman
   - devops
+excerpt: "Redmine es una aplicacion web para manejo de proyectos."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Redmine es una aplicacion web para manejo de proyectos.
 

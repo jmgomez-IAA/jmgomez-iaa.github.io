@@ -4,10 +4,14 @@ date: 2020-06-20
 categories:
   - blog
 tags:
-  - i3wm
   - chrome
   - sysadmin
+  - archlinux
+excerpt: "Chrome no esta incluido en los repositorios de Arch Linux, asi que buscamos chrome en AUR y obtenemos el paquete google-chrome (AUR)."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Chrome no esta incluido en los repositorios de Arch Linux, asi que buscamos chrome en AUR y obtenemos el paquete [google-chrome](https://aur.archlinux.org/packages/google-chrome/) (AUR).
 

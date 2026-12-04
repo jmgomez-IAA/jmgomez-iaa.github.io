@@ -4,11 +4,15 @@ date: 2020-04-21
 categories:
   - blog
 tags:
-  - i3wm
-  - arch
+  - gaisler
+  - archlinux
   - sysadmin
   - grlib
+excerpt: "Instalación de la versión de evaluación de GRMON3 en Arch Linux y primera conexión con una placa LEON3."
 ---
+
+**Entrada de 2020.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 ## Prerequisitos 
 `sudo pacman -S libusb libusb-compat`

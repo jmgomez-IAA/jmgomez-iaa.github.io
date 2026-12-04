@@ -6,8 +6,13 @@ categories:
 tags:
   - qemu
   - tools
-  - admin
+  - sysadmin
+  - archlinux
+excerpt: "QEMU permite emular una maquian X8664 de modo completo y por lo tanto lanzar un sistema operativo distinto a Linux. El entorno de virtualizacion requiere del soporte hardware en el procesador INTEL-VTX o AMD-V, en Intel y AMD respectivamente."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 QEMU permite emular una maquian X86_64 de modo completo y por lo tanto lanzar un sistema operativo distinto a Linux. El entorno de virtualizacion requiere del soporte hardware en el procesador INTEL-VTX o AMD-V, en Intel y AMD respectivamente.
 

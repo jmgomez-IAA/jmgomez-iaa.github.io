@@ -5,8 +5,13 @@ categories:
   - blog
 tags:
   - tools
-  - admin
+  - sysadmin
+  - archlinux
+excerpt: "Jekyll es un generador de sitios webs, estilo blog, estaticos escrito en Ruby."
 ---
+
+**Entrada de 2021.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 Jekyll es un generador de sitios webs, estilo blog, estaticos escrito en Ruby.
 

@@ -6,7 +6,7 @@ categories:
 tags:
   - fedora
   - sysadmin
-  - ELF32
+  - elf
 ---
 
 # Descripcion

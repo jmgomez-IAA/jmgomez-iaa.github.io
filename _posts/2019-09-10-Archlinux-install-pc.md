@@ -5,9 +5,13 @@ categories:
   - blog
 tags:
   - i3wm
-  - arch
+  - archlinux
   - sysadmin
+excerpt: "Guía rápida para instalar Arch Linux en el PC de trabajo: sistema base, nombre de equipo, red y zona horaria."
 ---
+
+**Entrada de 2019.** Las versiones de las herramientas y algunos pasos pueden haber cambiado desde entonces.
+{: .notice--warning}
 
 # Quick Guide
 
