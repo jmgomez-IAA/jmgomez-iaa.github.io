@@ -18,6 +18,7 @@ Páginas de los proyectos en los que he trabajado o que he documentado. Las de l
 | Proyecto | |
 |---|---|
 | [PLATO ComFPGA](https://jmgomez-iaa.github.io/plato-comfpga/) | Interfaz de bus SDRAM entre una FPGA RTAX y el GR712RC (2016). |
+| [GR712RC unit tests](https://jmgomez-iaa.github.io/sw-gr712-unit-test-web/) | Pruebas de hardware en C++ para las placas GR712RC de la DPU de PLATO (2019): SDRAM, GPIO, UART y SpaceWire. |
 | [SpaceWire Software Collection](https://jmgomez-iaa.github.io/SpaceWire_Software_Collection/) | Aplicaciones básicas para el STAR-Dundee Mk3, construidas con autotools. |
 | [sensor-iot](https://jmgomez-iaa.github.io/sensor-iot/) | Firmware de un nodo de sensores con SAM4S (2018): versión en C sobre ASF y reescritura en C++ con MCAL al estilo de *Real-Time C++*. |
 | [RTD temperature monitor](https://jmgomez-iaa.github.io/temp_rtd_monitor/) | Registro de temperatura con sondas RTD y una placa propia para Raspberry Pi. |
